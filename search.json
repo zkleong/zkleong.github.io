@@ -4,7 +4,14 @@
     "href": "index.html",
     "title": "Leong Zhuan Kee, Vis",
     "section": "",
-    "text": "I’m a PhD candidate in the Department of Econometrics and Business Statistics at Monash University. I use mathematical models to understand how multidrug-resistant organisms spread through intensive care units.\nMy main project is a mechanistic transmission model of multidrug-resistant Acinetobacter baumannii in an ICU ward. I fit it to hospital data, then use it to test infection control strategies such as environmental cleaning and patient screening. I also study the risk factors behind hospital-acquired infections.\nThe models rely on ICU and microbiology records kept by hand in separate files. To prepare them, I built a pipeline that links each patient’s records by ID and name and notes how each match was made.\nBehind every data point is a real person who was seriously unwell, and that keeps me grounded in this work.\nBefore the PhD, I spent two years as a research analyst at Sunway University’s Institute for Global Strategy and Competitiveness, forecasting for national policy work and running data analytics workshops. I also tutor statistics and analytics units at Monash in Malaysia and Australia.\nMy interests include computational epidemiology, infectious disease modeling, population health and health economics. The part I enjoy most is inference: working out what the data says about how an infection moved through a ward, and how confident we can be in that answer.\nOutside work: long walks 🚶‍♂️, the gym 🏋️, karaoke 🎤, gaming 🎮, the beach 🏖️, nature 🏔️, TV shows 📺, and resting.\nEmail: zhuan.leong@monash.edu"
+    "text": "Hi, I’m Zhuan Kee, but you can call me Vis. It comes from “Elvis”, back when I was 18 and had long sideburns and thicker hair. My good hair era is over, and I’m just Vis now.\nI use data and models to understand how infections spread, and what we can do to stop them.\nCurrently: writing up my PhD thesis, due February 2027.\nAway from my desk, I’m usually out on a long walk, at the gym, or at karaoke. Always happy to chat about work or life, so feel free to email me, or text me if you have my number."
+  },
+  {
+    "objectID": "index.html#recent-highlights",
+    "href": "index.html#recent-highlights",
+    "title": "Leong Zhuan Kee, Vis",
+    "section": "Recent highlights",
+    "text": "Recent highlights\n\nNov 2026: First place, PhD Interdisciplinary Team Challenge (PITCH)\nOct 2026: Best Paper Award, 19th Doctoral Colloquium\nJul 2026: First place, Pathogen Panic AMR Case Competition\n\nMore in my CV."
   },
   {
     "objectID": "blog/website/index.html",

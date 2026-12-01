@@ -1,0 +1,108 @@
+/* Home page header: photo beside name, role and links.
+   Colours come from Bootstrap variables so light and dark themes both work. */
+
+.home-hero {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 1rem 0 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.home-hero p:has(> .home-photo) {
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.home-photo {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.home-intro h1.home-name {
+  margin: 0 0 0.25rem;
+  font-size: 2rem;
+  border: none;
+}
+
+.home-role {
+  display: block;
+  color: var(--bs-secondary-color);
+  margin-bottom: 0.9rem;
+}
+
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+}
+
+.home-links a {
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.home-links a:hover {
+  text-decoration: underline;
+}
+
+/* Latest posts: plain list, no table chrome, no extra space below */
+#latest-posts table {
+  margin-bottom: 0;
+}
+
+#latest-posts thead {
+  display: none;
+}
+
+#latest-posts table,
+#latest-posts tr,
+#latest-posts td {
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+#latest-posts td {
+  padding: 0.3rem 1rem 0.3rem 0;
+}
+
+#latest-posts td:first-child {
+  color: var(--bs-secondary-color);
+  white-space: nowrap;
+  width: 1%;
+}
+
+#latest-posts td a {
+  font-weight: normal;
+}
+
+#latest-posts .listing-no-matching,
+#latest-posts .pagination {
+  display: none;
+}
+
+/* Phones: stack photo above text, centred */
+@media (max-width: 576px) {
+  .home-hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .home-photo {
+    width: 120px;
+    height: 120px;
+  }
+
+  .home-intro h1.home-name {
+    font-size: 1.6rem;
+  }
+
+  .home-links {
+    justify-content: center;
+  }
+}
