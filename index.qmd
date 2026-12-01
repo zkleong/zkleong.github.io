@@ -1,38 +1,42 @@
 ---
 title: "Leong Zhuan Kee, Vis"
 subtitle: "PhD Candidate in Econometrics & Business Statistics, Monash University"
-description: "Modeling how drug-resistant infections spread through intensive care units."
+description: "Modelling how drug-resistant bacteria spread in hospital intensive care units."
 image: images/profile.jpg
+css: styles.css
 about: # https://quarto.org/docs/websites/website-about.html
   template: trestles
   image-shape: round
   links:
+    - icon: file-pdf
+      text: CV
+      href: cv.pdf
+    - icon: envelope
+      text: Email
+      href: mailto:zhuan.leong@monash.edu
     - icon: github
-      text: Github
+      text: GitHub
       href: https://github.com/zkleong
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/zkleong/
 ---
 
-I'm a PhD candidate in the Department of Econometrics and Business Statistics at Monash University.
-I use mathematical models to understand how multidrug-resistant organisms spread through intensive care units.
+Hi, I'm Zhuan Kee, but you can call me Vis.
+It comes from "Elvis", back when I was 18 and had long sideburns and thicker hair.
+My good hair era is over, and I'm just Vis now.
 
-My main project is a mechanistic transmission model of multidrug-resistant *Acinetobacter baumannii* in an ICU ward.
-I fit it to hospital data, then use it to test infection control strategies such as environmental cleaning and patient screening.
-I also study the risk factors behind hospital-acquired infections.
+I use data and models to understand how infections spread, and what we can do to stop them.
 
-The models rely on ICU and microbiology records kept by hand in separate files.
-To prepare them, I built a pipeline that links each patient's records by ID and name and notes how each match was made.
+**Currently:** writing up my PhD thesis, due February 2027.
 
-Behind every data point is a real person who was seriously unwell, and that keeps me grounded in this work.
+Away from my desk, I'm usually out on a long walk, at the gym, or at karaoke.
+Always happy to chat about work or life, so feel free to [email me](mailto:zhuan.leong@monash.edu), or text me if you have my number.
 
-Before the PhD, I spent two years as a research analyst at Sunway University's Institute for Global Strategy and Competitiveness, forecasting for national policy work and running data analytics workshops.
-I also tutor statistics and analytics units at Monash in Malaysia and Australia.
+## Recent highlights
 
-My interests include computational epidemiology, infectious disease modeling, population health and health economics.
-The part I enjoy most is inference: working out what the data says about how an infection moved through a ward, and how confident we can be in that answer.
+- **Nov 2026:** First place, PhD Interdisciplinary Team Challenge (PITCH)
+- **Oct 2026:** Best Paper Award, 19th Doctoral Colloquium
+- **Jul 2026:** First place, Pathogen Panic AMR Case Competition
 
-Outside work: long walks 🚶‍♂️, the gym 🏋️, karaoke 🎤, gaming 🎮, the beach 🏖️, nature 🏔️, TV shows 📺, and resting.
-
-Email: zhuan.leong@monash.edu
+More in my [CV](cv.qmd).
