@@ -23,8 +23,7 @@ about: # https://quarto.org/docs/websites/website-about.html
 ---
 
 Hi, I'm Zhuan Kee, but you can call me Vis.
-It comes from "Elvis", back when I was 18 and had long sideburns and thicker hair.
-My good hair era is over, and I'm just Vis now.
+It started as "Elvis" when I was 18 and had long sideburns and much better hair. The sideburns are gone, so now it's just Vis.
 
 I use data and models to understand how infections spread, and what we can do to stop them.
 
