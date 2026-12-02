@@ -75,6 +75,10 @@ Supervisors: Ewilly Liew, Patricia Lau
 
 **[Using ChatGPT for Academic Work](https://drive.google.com/file/d/1sI_SaKPPdakqJahGsiPu44qSTGrcEASD/view?usp=drive_link)** <br> **Leong, Z.K.** <br> *Class presentation, BEX6200 Research Philosophy, Monash University* [April 2024]{.cvdate}
 
+## Software
+
+**[MDRO Dashboard](https://zkleong.com/mdr_dashboard_xls/)** <br> *Open-source Excel workbook for hospital infection control teams · Developer* [December 2026]{.cvdate}
+
 ## Awards
 
 **PhD Interdisciplinary Team Challenge (PITCH) 2026** <br> *First Place · Monash University* [November 2026]{.cvdate}

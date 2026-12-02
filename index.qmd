@@ -39,3 +39,7 @@ Always happy to chat about work or life, so feel free to [email me](mailto:zhuan
 - **Jul 2026:** First place, Pathogen Panic AMR Case Competition
 
 More in my [CV](cv.qmd).
+
+## Tools
+
+**[MDRO Dashboard](https://zkleong.com/mdr_dashboard_xls/):** a free Excel workbook for hospital infection control teams to track multidrug-resistant organisms. Enter your isolates and inpatient totals, and it gives you monthly incidence and prevalence, charts and a one-page report.
