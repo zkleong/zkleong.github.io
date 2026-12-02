@@ -1,38 +1,17 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Leong Zhuan Kee, Vis",
+    "objectID": "software.html",
+    "href": "software.html",
+    "title": "Software",
     "section": "",
-    "text": "Hi, I’m Zhuan Kee, but you can call me Vis. It started as “Elvis” when I was 18 and had long sideburns and much better hair. The sideburns are gone, so now it’s just Vis.\nI use data and models to understand how infections spread, and what we can do to stop them.\nCurrently: writing up my PhD thesis, due February 2027.\nAway from my desk, I’m usually out on a long walk, at the gym, or at karaoke. Always happy to chat about work or life, so feel free to email me, or text me if you have my number."
+    "text": "A free Excel workbook for hospital infection control teams to track multidrug-resistant organisms (MDRO). Enter your isolates and inpatient totals, and it gives you monthly incidence and prevalence, charts and a one-page report.\nNeeds Excel 2021 or Microsoft 365.\nWebsite and guide · Download the workbook · Source code\n\n\n\nMonthly report (made-up test patients)"
   },
   {
-    "objectID": "index.html#recent-highlights",
-    "href": "index.html#recent-highlights",
-    "title": "Leong Zhuan Kee, Vis",
-    "section": "Recent highlights",
-    "text": "Recent highlights\n\nNov 2026: First place, PhD Interdisciplinary Team Challenge (PITCH)\nOct 2026: Best Paper Award, 19th Doctoral Colloquium\nJul 2026: First place, Pathogen Panic AMR Case Competition\n\nMore in my CV."
-  },
-  {
-    "objectID": "index.html#tools",
-    "href": "index.html#tools",
-    "title": "Leong Zhuan Kee, Vis",
-    "section": "Tools",
-    "text": "Tools\nMDRO Dashboard: a free Excel workbook for hospital infection control teams to track multidrug-resistant organisms. Enter your isolates and inpatient totals, and it gives you monthly incidence and prevalence, charts and a one-page report."
-  },
-  {
-    "objectID": "blog/website/index.html",
-    "href": "blog/website/index.html",
-    "title": "I Finally Have a Website (Built with Quarto!)",
+    "objectID": "software.html#mdro-dashboard",
+    "href": "software.html#mdro-dashboard",
+    "title": "Software",
     "section": "",
-    "text": "Overcomplicating My Website (Then Got It Done with Quarto)\nFinally, I have a working website! This has been a Hacky Hour project of mine throughout the semester. It seems easy at first—but I got a bit ambitious. I thought, “I want to design it exactly the way I want to,” and went down a whole rabbit hole… only to realise, I’m not a web developer.\nWhile I definitely learned a lot along the way, what I needed for my website could’ve been done way more easily using the templates that already exist. I wish I had known that earlier. The first few weeks were basically me messing around, trying to get Claude to design a beautiful layout for me.\nEventually, I just gave in (gratefully) and settled on the ready-made Quarto website template.\nBig shoutout to the NUMBAT team, particularly the HACKY HOUR group\nThis whole thing wouldn’t have been possible without the help from the NUMBAT team at Monash. I’m incredibly new to all this, and they’ve been so generous—helping me with all the little things I needed to get this site functioning. It would’ve been so much harder (and way more time-consuming) without them.\nStill a bit bare, but it’s a start\n\n\n\n\n\n\nHomepage\n\n\n\n\n\n\n\nCV-html\n\n\n\n\n\n\n\n\n\nCV-pdf\n\n\n\n\n\nRight now, the website still looks pretty empty, but I’ll be filling it up over time. Most of my energy so far has gone into building the CV page. Even just wrapping my head around how a Quarto website works took up a surprising amount of time. What really helped, though, was the amazing community of people who’ve put in the effort to make this process more beginner-friendly.\nHere are a few of the resources I used (aside from the wonderful humans from Hacky Hour):\n\nPosit PBC on Youtube – Their videos on building personal websites with Quarto were my main reference point and helped me get started.\nThe Quarto GitHub repository – It was super useful to see how they built their own website.\nPublishing both HTML and PDF with Quarto by Cynthia Huang – This was a game changer for building my CV page. It showed me how to create a clean HTML page and render a PDF version alongside it.\n\nFeeling excited (and just slightly overwhelmed)\nNow that the site is up, I suddenly feel like there’s so much I can do with it—so many ideas I could add, projects to showcase, things to try out. It’s exciting! Of course, time and energy are limited, so we’ll see how much I can actually get done… but I’m hopeful.\nIf you’re thinking of building your own site: go for it. Keep it simple. Don’t overthink it (like I did). Use the templates. Ask for help. It really does get better the more you chip away at it.\nAnd just like that… I think this is my first blog post on the site. Wild."
-  },
-  {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog",
-    "section": "",
-    "text": "I Finally Have a Website (Built with Quarto!)\n\n\n\nWebsite\n\nQuarto\n\nAppreciation\n\n\n\nLessons learned, resources used, and lots of gratitude.\n\n\n\n\n\nMay 29, 2025\n\n\nZhuan Kee, Vis\n\n\n\n\n\nNo matching items"
+    "text": "A free Excel workbook for hospital infection control teams to track multidrug-resistant organisms (MDRO). Enter your isolates and inpatient totals, and it gives you monthly incidence and prevalence, charts and a one-page report.\nNeeds Excel 2021 or Microsoft 365.\nWebsite and guide · Download the workbook · Source code\n\n\n\nMonthly report (made-up test patients)"
   },
   {
     "objectID": "cv.html",
@@ -96,5 +75,40 @@
     "title": "Curriculum Vitae",
     "section": "Professional development",
     "text": "Professional development\nMIDSEA Summer School 2026 (Inference track) | UNIMAS and MIDSEA 2026\nApplied Methods of Cost-Effectiveness Analysis in Healthcare | Oxford Population Health 2022\nMachine Learning (Andrew Ng) | Coursera 2020\nData Scientist with R career track | DataCamp 2017 – 2019"
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "I Finally Have a Website (Built with Quarto!)\n\n\n\nWebsite\n\nQuarto\n\nAppreciation\n\n\n\nLessons learned, resources used, and lots of gratitude.\n\n\n\n\n\nMay 29, 2025\n\n\nZhuan Kee, Vis\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "blog/website/index.html",
+    "href": "blog/website/index.html",
+    "title": "I Finally Have a Website (Built with Quarto!)",
+    "section": "",
+    "text": "Overcomplicating My Website (Then Got It Done with Quarto)\nFinally, I have a working website! This has been a Hacky Hour project of mine throughout the semester. It seems easy at first—but I got a bit ambitious. I thought, “I want to design it exactly the way I want to,” and went down a whole rabbit hole… only to realise, I’m not a web developer.\nWhile I definitely learned a lot along the way, what I needed for my website could’ve been done way more easily using the templates that already exist. I wish I had known that earlier. The first few weeks were basically me messing around, trying to get Claude to design a beautiful layout for me.\nEventually, I just gave in (gratefully) and settled on the ready-made Quarto website template.\nBig shoutout to the NUMBAT team, particularly the HACKY HOUR group\nThis whole thing wouldn’t have been possible without the help from the NUMBAT team at Monash. I’m incredibly new to all this, and they’ve been so generous—helping me with all the little things I needed to get this site functioning. It would’ve been so much harder (and way more time-consuming) without them.\nStill a bit bare, but it’s a start\n\n\n\n\n\n\nHomepage\n\n\n\n\n\n\n\nCV-html\n\n\n\n\n\n\n\n\n\nCV-pdf\n\n\n\n\n\nRight now, the website still looks pretty empty, but I’ll be filling it up over time. Most of my energy so far has gone into building the CV page. Even just wrapping my head around how a Quarto website works took up a surprising amount of time. What really helped, though, was the amazing community of people who’ve put in the effort to make this process more beginner-friendly.\nHere are a few of the resources I used (aside from the wonderful humans from Hacky Hour):\n\nPosit PBC on Youtube – Their videos on building personal websites with Quarto were my main reference point and helped me get started.\nThe Quarto GitHub repository – It was super useful to see how they built their own website.\nPublishing both HTML and PDF with Quarto by Cynthia Huang – This was a game changer for building my CV page. It showed me how to create a clean HTML page and render a PDF version alongside it.\n\nFeeling excited (and just slightly overwhelmed)\nNow that the site is up, I suddenly feel like there’s so much I can do with it—so many ideas I could add, projects to showcase, things to try out. It’s exciting! Of course, time and energy are limited, so we’ll see how much I can actually get done… but I’m hopeful.\nIf you’re thinking of building your own site: go for it. Keep it simple. Don’t overthink it (like I did). Use the templates. Ask for help. It really does get better the more you chip away at it.\nAnd just like that… I think this is my first blog post on the site. Wild."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Leong Zhuan Kee, Vis",
+    "section": "",
+    "text": "Hi, I’m Zhuan Kee, but you can call me Vis. It started as “Elvis” when I was 18 and had long sideburns and much better hair. The sideburns are gone, so now it’s just Vis.\nI use data and models to understand how infections spread, and what we can do to stop them.\nCurrently: writing up my PhD thesis, due February 2027.\nAway from my desk, I’m usually out on a long walk, at the gym, or at karaoke. Always happy to chat about work or life, so feel free to email me, or text me if you have my number."
+  },
+  {
+    "objectID": "index.html#recent-highlights",
+    "href": "index.html#recent-highlights",
+    "title": "Leong Zhuan Kee, Vis",
+    "section": "Recent highlights",
+    "text": "Recent highlights\n\nNov 2026: First place, PhD Interdisciplinary Team Challenge (PITCH)\nOct 2026: Best Paper Award, 19th Doctoral Colloquium\nJul 2026: First place, Pathogen Panic AMR Case Competition\n\nMore in my CV."
+  },
+  {
+    "objectID": "index.html#software",
+    "href": "index.html#software",
+    "title": "Leong Zhuan Kee, Vis",
+    "section": "Software",
+    "text": "Software\nMDRO Dashboard: a free Excel workbook that helps hospital infection control teams track multidrug-resistant organisms.\nMore on my Software page."
   }
 ]
