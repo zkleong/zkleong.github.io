@@ -32,6 +32,8 @@ website:
     left:
       - href: cv.qmd
         text: CV
+      - href: software.qmd
+        text: Software
       - href: blog/index.qmd
         text: Blog
   google-analytics: "G-1SJD59DYT7"

@@ -1,0 +1,14 @@
+---
+title: "Software"
+description: "Free, open-source tools by Leong Zhuan Kee (Vis)."
+---
+
+## MDRO Dashboard
+
+A free Excel workbook for hospital infection control teams to track multidrug-resistant organisms (MDRO). Enter your isolates and inpatient totals, and it gives you monthly incidence and prevalence, charts and a one-page report.
+
+Needs Excel 2021 or Microsoft 365.
+
+[Website and guide](https://zkleong.com/mdr_dashboard_xls/) · [Download the workbook](https://zkleong.com/mdr_dashboard_xls/mdro-dashboard.xlsx) · [Source code](https://github.com/zkleong/mdr_dashboard_xls)
+
+[![Monthly report (made-up test patients)](images/mdro-dashboard.jpg){fig-alt="MDRO report for April 2026: a table of cases and prevalence rate by organism, followed by a list of new cases."}](https://zkleong.com/mdr_dashboard_xls/)

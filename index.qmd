@@ -40,6 +40,8 @@ Always happy to chat about work or life, so feel free to [email me](mailto:zhuan
 
 More in my [CV](cv.qmd).
 
-## Tools
+## Software
 
-**[MDRO Dashboard](https://zkleong.com/mdr_dashboard_xls/):** a free Excel workbook for hospital infection control teams to track multidrug-resistant organisms. Enter your isolates and inpatient totals, and it gives you monthly incidence and prevalence, charts and a one-page report.
+**[MDRO Dashboard](https://zkleong.com/mdr_dashboard_xls/):** a free Excel workbook that helps hospital infection control teams track multidrug-resistant organisms.
+
+More on my [Software](software.qmd) page.
