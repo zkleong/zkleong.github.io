@@ -1,61 +1,5 @@
 [
   {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog",
-    "section": "",
-    "text": "What was I listening to this year?\n\n\n\nMusic\n\nData\n\n\n\nI made my own Spotify Wrapped, mostly because I was curious.\n\n\n\n\n\nDec 23, 2026\n\n\nZhuan Kee, Vis\n\n\n\n\n\n\n\n\n\n\n\n\nI Finally Have a Website (Built with Quarto!)\n\n\n\nWebsite\n\nQuarto\n\nAppreciation\n\n\n\nLessons learned, resources used, and lots of gratitude.\n\n\n\n\n\nMay 29, 2025\n\n\nZhuan Kee, Vis\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "blog/spotify-2026/index.html",
-    "href": "blog/spotify-2026/index.html",
-    "title": "What was I listening to this year?",
-    "section": "",
-    "text": "The fun part of early December is opening Spotify Wrapped. I’m always excited to find out my top song of the year. Sometimes I’m also a bit disappointed, because… is that for real? I don’t think I listened to this song that much, and I don’t even choose this artist that often.\nSo this year I finally did something I’d been wanting to do, and made my own version.\nYou can ask Spotify for your full listening history, and it’s very detailed: what you played, when you played it, and whether you tapped on it or it came on after the last one. That’s when it clicked. Some of my top songs and artists are there because Spotify played them after the ones I chose.\nIt’s been a fun break from my PhD, and I understand my own music a bit better now. Have a look!"
-  },
-  {
-    "objectID": "blog/spotify-2026/index.html#what-i-noticed",
-    "href": "blog/spotify-2026/index.html#what-i-noticed",
-    "title": "What was I listening to this year?",
-    "section": "What I noticed",
-    "text": "What I noticed\nQueen is at the top whichever way I count, and Somebody To Love is always a favourite. That song gets me.\nSome great songs came on without me choosing them, like Sign of the Times (thanks, Project Hail Mary, for bringing that one back). Then there are The Winner Takes It All and All Too Well, which I always go looking for.\nI love the comebacks the most. Until June, I hadn’t played Everybody Hurts in seven years, though I’ve probably sung it at karaoke in between. Ah, good to have Avril Lavigne back."
-  },
-  {
-    "objectID": "blog/spotify-2026/index.html#try-it-yourself",
-    "href": "blog/spotify-2026/index.html#try-it-yourself",
-    "title": "What was I listening to this year?",
-    "section": "Try it yourself",
-    "text": "Try it yourself\nYou can request your data from Spotify’s account privacy page. Ask for the extended history, and give it some time to arrive. Then you can make your own videos with the code on GitHub.\nIf we have a song in common, tell me. If it’s a karaoke song, even better."
-  },
-  {
-    "objectID": "blog/spotify-2026/index.html#more-from-my-year",
-    "href": "blog/spotify-2026/index.html#more-from-my-year",
-    "title": "What was I listening to this year?",
-    "section": "More from my year",
-    "text": "More from my year\nA few more things I was curious about. Tap one to play it.\n\n\nNext.\n\nI pressed next 1,632 times this year, on 930 different songs. Once it was 49 in a row. These are the ones I skipped the most. Sorry, Starship and The Cranberries.\n\n\nHow do I start?\n\nThe first song when I come back after half an hour or more. Queen opened 49 of my 515 listening sessions. Under Pressure is a good way to start, apparently.\n\n\nSongs that find me\n\nThe songs that came on by themselves the most. The Winner Takes It All found me 47 times, and I still went looking for it another 16.\n\n\nNew songs I kept\n\n473 new songs came on by themselves this year, and 14 became songs I put on myself. Here are the five I put on the most. Manchild took 38 days to win me over.\n\n\nDo I let it play?\n\nWhen a song comes on by itself, how often do I let it play? It was 90% at the end of 2023, 53% in the middle of 2025, and it's 63% now. Maybe I got pickier?\n\n\n\n\nTechnical notes\n\nThe data is my Extended Streaming History, from January 1 to November 15, 2026.\nA play is anything over 30 seconds, and Spotify Wrapped counts them all. “The ones I put on” are the plays where I tapped the song, pressed play or went back to it. The rest came on by themselves, from autoplay, shuffle or a playlist. They’re the grey part of the Somebody To Love chart.\nMy top songs combine different versions and some covers, which is how Meryl Streep and ABBA ended up sharing a spot. “More from my year” combines them too, so a song can have more plays there than on Spotify Wrapped.\nIn “Next.”, a skip is any time I pressed next, however long the song had played. In “Skip. Play. Repeat.”, it’s pressing next within the first 30 seconds, so nothing counts as both a skip and a play. “New” means it had never been played on my Spotify before. “Do I let it play?” goes by quarter, starting in 2022.\nOcean and sleep sounds count towards the minutes and plays, but not the artists.\nMy history has no plays from 2021, so “Welcome back” may be missing some.\nI did the counting in R and made the videos with Remotion. AI helped me write the code, which made this much faster. I decided what to count, what to compare and what to show, and it all runs from scripts, so I can do it again next year."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Leong Zhuan Kee, Vis",
-    "section": "",
-    "text": "Hi, I’m Zhuan Kee, but you can call me Vis. It started as “Elvis” when I was 18 and had long sideburns and much better hair. The sideburns are gone, so now it’s just Vis.\nI use data and models to understand how infections spread, and what we can do to stop them.\nCurrently: writing up my PhD thesis, due February 2027.\nAway from my desk, I’m usually out on a long walk, at the gym, or at karaoke. Always happy to chat about work or life, so feel free to email me, or text me if you have my number."
-  },
-  {
-    "objectID": "index.html#recent-highlights",
-    "href": "index.html#recent-highlights",
-    "title": "Leong Zhuan Kee, Vis",
-    "section": "Recent highlights",
-    "text": "Recent highlights\n\nNov 2026: First place, PhD Interdisciplinary Team Challenge (PITCH)\nOct 2026: Best Paper Award, 19th Doctoral Colloquium\nJul 2026: First place, Pathogen Panic AMR Case Competition\n\nMore in my CV."
-  },
-  {
-    "objectID": "index.html#software",
-    "href": "index.html#software",
-    "title": "Leong Zhuan Kee, Vis",
-    "section": "Software",
-    "text": "Software\nMDRO Dashboard: a free Excel workbook that helps hospital infection control teams track multidrug-resistant organisms.\nMore on my Software page."
-  },
-  {
     "objectID": "software.html",
     "href": "software.html",
     "title": "Software",
@@ -74,7 +18,7 @@
     "href": "cv.html",
     "title": "Curriculum Vitae",
     "section": "",
-    "text": "zhuan.leong@monash.edu | Subang Jaya, Malaysia  zkleong.com | ORCID 0009-0002-0245-8288 | GitHub zkleong"
+    "text": "zhuan.leong@gmail.com | Subang Jaya, Malaysia  zkleong.com | ORCID 0009-0002-0245-8288 | GitHub zkleong"
   },
   {
     "objectID": "cv.html#education",
@@ -133,10 +77,66 @@
     "text": "Professional development\nMIDSEA Summer School 2026 (Inference track) | UNIMAS and MIDSEA 2026\nApplied Methods of Cost-Effectiveness Analysis in Healthcare | Oxford Population Health 2022\nMachine Learning (Andrew Ng) | Coursera 2020\nData Scientist with R career track | DataCamp 2017 – 2019"
   },
   {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "What was I listening to this year?\n\n\n\nMusic\n\nData\n\n\n\nI made my own Spotify Wrapped, mostly because I was curious.\n\n\n\n\n\nDec 23, 2026\n\n\nZhuan Kee, Vis\n\n\n\n\n\n\n\n\n\n\n\n\nI Finally Have a Website (Built with Quarto!)\n\n\n\nWebsite\n\nQuarto\n\nAppreciation\n\n\n\nLessons learned, resources used, and lots of gratitude.\n\n\n\n\n\nMay 29, 2025\n\n\nZhuan Kee, Vis\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "blog/spotify-2026/index.html",
+    "href": "blog/spotify-2026/index.html",
+    "title": "What was I listening to this year?",
+    "section": "",
+    "text": "The fun part of early December is opening Spotify Wrapped. I’m always excited to find out my top song of the year. Sometimes I’m also a bit disappointed, because… is that for real? I don’t think I listened to this song that much, and I don’t even choose this artist that often.\nSo this year I finally did something I’d been wanting to do, and made my own version.\nYou can ask Spotify for your full listening history, and it’s very detailed: what you played, when you played it, and whether you tapped on it or it came on after the last one. That’s when it clicked. Some of my top songs and artists are there because Spotify played them after the ones I chose.\nIt’s been a fun break from my PhD, and I understand my own music a bit better now. Have a look!"
+  },
+  {
+    "objectID": "blog/spotify-2026/index.html#what-i-noticed",
+    "href": "blog/spotify-2026/index.html#what-i-noticed",
+    "title": "What was I listening to this year?",
+    "section": "What I noticed",
+    "text": "What I noticed\nQueen is at the top whichever way I count, and Somebody To Love is always a favourite. That song gets me.\nSome great songs came on without me choosing them, like Sign of the Times (thanks, Project Hail Mary, for bringing that one back). Then there are The Winner Takes It All and All Too Well, which I always go looking for.\nI love the comebacks the most. Until June, I hadn’t played Everybody Hurts in seven years, though I’ve probably sung it at karaoke in between. Ah, good to have Avril Lavigne back."
+  },
+  {
+    "objectID": "blog/spotify-2026/index.html#try-it-yourself",
+    "href": "blog/spotify-2026/index.html#try-it-yourself",
+    "title": "What was I listening to this year?",
+    "section": "Try it yourself",
+    "text": "Try it yourself\nYou can request your data from Spotify’s account privacy page. Ask for the extended history, and give it some time to arrive. Then you can make your own videos with the code on GitHub.\nIf we have a song in common, tell me. If it’s a karaoke song, even better."
+  },
+  {
+    "objectID": "blog/spotify-2026/index.html#more-from-my-year",
+    "href": "blog/spotify-2026/index.html#more-from-my-year",
+    "title": "What was I listening to this year?",
+    "section": "More from my year",
+    "text": "More from my year\nA few more things I was curious about. Tap one to play it.\n\n\nNext.\n\nI pressed next 1,632 times this year, on 930 different songs. Once it was 49 in a row. These are the ones I skipped the most. Sorry, Starship and The Cranberries.\n\n\nHow do I start?\n\nThe first song when I come back after half an hour or more. Queen opened 49 of my 515 listening sessions. Under Pressure is a good way to start, apparently.\n\n\nSongs that find me\n\nThe songs that came on by themselves the most. The Winner Takes It All found me 47 times, and I still went looking for it another 16.\n\n\nNew songs I kept\n\n473 new songs came on by themselves this year, and 14 became songs I put on myself. Here are the five I put on the most. Manchild took 38 days to win me over.\n\n\nDo I let it play?\n\nWhen a song comes on by itself, how often do I let it play? It was 90% at the end of 2023, 53% in the middle of 2025, and it's 63% now. Maybe I got pickier?\n\n\n\n\nTechnical notes\n\nThe data is my Extended Streaming History, from January 1 to November 15, 2026.\nA play is anything over 30 seconds, and Spotify Wrapped counts them all. “The ones I put on” are the plays where I tapped the song, pressed play or went back to it. The rest came on by themselves, from autoplay, shuffle or a playlist. They’re the grey part of the Somebody To Love chart.\nMy top songs combine different versions and some covers, which is how Meryl Streep and ABBA ended up sharing a spot. “More from my year” combines them too, so a song can have more plays there than on Spotify Wrapped.\nIn “Next.”, a skip is any time I pressed next, however long the song had played. In “Skip. Play. Repeat.”, it’s pressing next within the first 30 seconds, so nothing counts as both a skip and a play. “New” means it had never been played on my Spotify before. “Do I let it play?” goes by quarter, starting in 2022.\nOcean and sleep sounds count towards the minutes and plays, but not the artists.\nMy history has no plays from 2021, so “Welcome back” may be missing some.\nI did the counting in R and made the videos with Remotion. AI helped me write the code, which made this much faster. I decided what to count, what to compare and what to show, and it all runs from scripts, so I can do it again next year."
+  },
+  {
     "objectID": "blog/website/index.html",
     "href": "blog/website/index.html",
     "title": "I Finally Have a Website (Built with Quarto!)",
     "section": "",
     "text": "Overcomplicating My Website (Then Got It Done with Quarto)\nFinally, I have a working website! This has been a Hacky Hour project of mine throughout the semester. It seems easy at first—but I got a bit ambitious. I thought, “I want to design it exactly the way I want to,” and went down a whole rabbit hole… only to realise, I’m not a web developer.\nWhile I definitely learned a lot along the way, what I needed for my website could’ve been done way more easily using the templates that already exist. I wish I had known that earlier. The first few weeks were basically me messing around, trying to get Claude to design a beautiful layout for me.\nEventually, I just gave in (gratefully) and settled on the ready-made Quarto website template.\nBig shoutout to the NUMBAT team, particularly the HACKY HOUR group\nThis whole thing wouldn’t have been possible without the help from the NUMBAT team at Monash. I’m incredibly new to all this, and they’ve been so generous—helping me with all the little things I needed to get this site functioning. It would’ve been so much harder (and way more time-consuming) without them.\nStill a bit bare, but it’s a start\n\n\n\n\n\n\nHomepage\n\n\n\n\n\n\n\nCV-html\n\n\n\n\n\n\n\n\n\nCV-pdf\n\n\n\n\n\nRight now, the website still looks pretty empty, but I’ll be filling it up over time. Most of my energy so far has gone into building the CV page. Even just wrapping my head around how a Quarto website works took up a surprising amount of time. What really helped, though, was the amazing community of people who’ve put in the effort to make this process more beginner-friendly.\nHere are a few of the resources I used (aside from the wonderful humans from Hacky Hour):\n\nPosit PBC on Youtube – Their videos on building personal websites with Quarto were my main reference point and helped me get started.\nThe Quarto GitHub repository – It was super useful to see how they built their own website.\nPublishing both HTML and PDF with Quarto by Cynthia Huang – This was a game changer for building my CV page. It showed me how to create a clean HTML page and render a PDF version alongside it.\n\nFeeling excited (and just slightly overwhelmed)\nNow that the site is up, I suddenly feel like there’s so much I can do with it—so many ideas I could add, projects to showcase, things to try out. It’s exciting! Of course, time and energy are limited, so we’ll see how much I can actually get done… but I’m hopeful.\nIf you’re thinking of building your own site: go for it. Keep it simple. Don’t overthink it (like I did). Use the templates. Ask for help. It really does get better the more you chip away at it.\nAnd just like that… I think this is my first blog post on the site. Wild."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Leong Zhuan Kee, Vis",
+    "section": "",
+    "text": "Hi, I’m Zhuan Kee, but you can call me Vis. It started as “Elvis” when I was 18 and had long sideburns and much better hair. The sideburns are gone, so now it’s just Vis.\nI use data and models to understand how infections spread, and what we can do to stop them.\nCurrently: writing up my PhD thesis, due February 2027.\nAway from my desk, I’m usually out on a long walk, at the gym, or at karaoke. Always happy to chat about work or life, so feel free to email me, or text me if you have my number."
+  },
+  {
+    "objectID": "index.html#recent-highlights",
+    "href": "index.html#recent-highlights",
+    "title": "Leong Zhuan Kee, Vis",
+    "section": "Recent highlights",
+    "text": "Recent highlights\n\nNov 2026: First place, PhD Interdisciplinary Team Challenge (PITCH)\nOct 2026: Best Paper Award, 19th Doctoral Colloquium\nJul 2026: First place, Pathogen Panic AMR Case Competition\n\nMore in my CV."
+  },
+  {
+    "objectID": "index.html#software",
+    "href": "index.html#software",
+    "title": "Leong Zhuan Kee, Vis",
+    "section": "Software",
+    "text": "Software\nMDRO Dashboard: a free Excel workbook that helps hospital infection control teams track multidrug-resistant organisms.\nMore on my Software page."
   }
 ]
