@@ -1,0 +1,4 @@
+# Show draft posts while previewing: quarto preview --profile drafts
+# Normal render and publish do not use this file, so drafts stay hidden there.
+website:
+  draft-mode: visible
