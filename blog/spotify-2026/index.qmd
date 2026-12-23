@@ -73,6 +73,7 @@ Ah, good to have Avril Lavigne back.
 
 You can request your data from Spotify's [account privacy page](https://www.spotify.com/account/privacy/).
 Ask for the extended history, and give it some time to arrive.
+Then you can make your own videos with [my code on GitHub](https://github.com/zkleong/my-own-wrapped).
 
 If we have a song in common, tell me.
 If it's a karaoke song, even better.
@@ -134,7 +135,6 @@ Tap one to play it.
 - I did the counting in R and made the videos with [Remotion](https://www.remotion.dev/).
   AI helped me write the code, which made this much faster.
   I decided what to count, what to compare and what to show, and it all runs from scripts, so I can do it again next year.
-  If you want to make your own, [the code is on GitHub](https://github.com/zkleong/my-own-wrapped).
 
 ```{=html}
 </details>
