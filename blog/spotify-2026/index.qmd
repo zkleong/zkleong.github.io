@@ -73,7 +73,7 @@ Ah, good to have Avril Lavigne back.
 
 You can request your data from Spotify's [account privacy page](https://www.spotify.com/account/privacy/).
 Ask for the extended history, and give it some time to arrive.
-Then you can make your own videos with [my code on GitHub](https://github.com/zkleong/my-own-wrapped).
+Then you can make your own videos with [the code on GitHub](https://github.com/zkleong/my-own-wrapped).
 
 If we have a song in common, tell me.
 If it's a karaoke song, even better.
