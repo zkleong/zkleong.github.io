@@ -13,7 +13,7 @@ about: # https://quarto.org/docs/websites/website-about.html
       href: cv.pdf
     - icon: envelope
       text: Email
-      href: mailto:zhuan.leong@monash.edu
+      href: mailto:zhuan.leong@gmail.com
     - icon: github
       text: GitHub
       href: https://github.com/zkleong
@@ -30,7 +30,7 @@ I use data and models to understand how infections spread, and what we can do to
 **Currently:** writing up my PhD thesis, due February 2027.
 
 Away from my desk, I'm usually out on a long walk, at the gym, or at karaoke.
-Always happy to chat about work or life, so feel free to [email me](mailto:zhuan.leong@monash.edu), or text me if you have my number.
+Always happy to chat about work or life, so feel free to [email me](mailto:zhuan.leong@gmail.com), or text me if you have my number.
 
 ## Recent highlights
 
