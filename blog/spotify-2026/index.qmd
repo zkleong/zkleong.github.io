@@ -1,0 +1,142 @@
+---
+title: "What was I listening to this year?"
+description: "I made my own Spotify Wrapped, mostly because I was curious."
+author: "Zhuan Kee, Vis"
+date: "12/23/2026"
+image: cover.png
+image-alt: "A teal card reading: My 2026 in music, 17,064 minutes of listening."
+css: wrapped.css
+toc: false
+resources:
+  - story.js
+  - "story/*"
+  - "story/wide/*"
+  - "story/more/*"
+  - more.js
+categories:
+  - Music
+  - Data
+---
+
+::: {.intro}
+The fun part of early December is opening Spotify Wrapped.
+I'm always excited to find out my top song of the year.
+Sometimes I'm also a bit disappointed, because... is that for real?
+I don't think I listened to this song that much, and I don't even choose this artist that often.
+
+So this year I finally did something I'd been wanting to do, and made my own version.
+
+You can ask Spotify for your full listening history, and it's very detailed: what you played, when you played it, and whether you tapped on it or it came on after the last one.
+That's when it clicked.
+Some of my top songs and artists are there because Spotify played them after the ones I chose.
+
+It's been a fun break from my PhD, and I understand my own music a bit better now.
+Have a look!
+:::
+
+```{=html}
+<section class="story" role="region" aria-roledescription="carousel" aria-label="My year in music, in 7 short videos" tabindex="0">
+<button class="story-arrow prev" type="button" aria-label="Previous video"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+<div class="story-frame">
+<video muted playsinline preload="none" data-name="1-intro" data-title="My 2026 in music" aria-label="My 2026 in music: 17,064 minutes of listening, almost 12 days straight: 4,774 plays, 627 artists, and a whole lot of Queen."></video>
+<video hidden muted playsinline preload="none" data-name="2-songs" data-title="My top songs" aria-label="My top songs: My Spotify Wrapped top 5 (Somebody To Love, Under Pressure, Dreams, Sign of the Times, Take on Me) turns into the ones I put on myself: Somebody To Love 23 times, Under Pressure 22, The Winner Takes It All 16, All Too Well 15, Dreams 13."></video>
+<video hidden muted playsinline preload="none" data-name="3-artists" data-title="My top artists" aria-label="My top artists: On Spotify Wrapped: Queen, Taylor Swift, ABBA, Katy Perry, Lady Gaga. The ones I put on myself: Queen 65 times, Taylor Swift 40, My Chemical Romance 19, ABBA 15, Bon Jovi 14."></video>
+<video hidden muted playsinline preload="none" data-name="6-skip-play" data-title="Skip. Play. Repeat." aria-label="Skip. Play. Repeat.: Songs I skip one day and play the next. Somewhere Only We Know: skipped 6 times, played 22."></video>
+<video hidden muted playsinline preload="none" data-name="7-never-left" data-title="The one that never left" aria-label="The one that never left: Somebody To Love by Queen, played every month from January to November. 47 plays, 23 times I put it on."></video>
+<video hidden muted playsinline preload="none" data-name="8-welcome-back" data-title="Welcome back" aria-label="Welcome back: Five songs I went back to after more than 3 years: Everybody Hurts, Rude Boy, It Only Gets Much Worse, Cups and 分分鐘需要你."></video>
+<video hidden muted playsinline preload="none" data-name="9-top-five" data-title="My top 5" aria-label="My top 5: Songs: Somebody To Love, Under Pressure, The Winner Takes It All, All Too Well, Dreams. Artists: Queen, Taylor Swift, My Chemical Romance, ABBA, Bon Jovi."></video>
+<div class="story-bars" aria-hidden="true"></div>
+<button class="story-play" type="button"><i class="bi bi-play-fill" aria-hidden="true"></i> <span>Play</span></button>
+</div>
+<button class="story-arrow next" type="button" aria-label="Next video"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+<div class="story-foot"><button class="story-toggle" type="button" aria-label="Play"><i class="bi bi-play-fill" aria-hidden="true"></i></button><span class="story-now" aria-live="polite"></span></div>
+<p class="story-hint">Tap for next, hold to pause. No sound.</p>
+</section>
+<noscript><p>The videos need JavaScript. <a href="story/wide/9-top-five.jpg">Here is my top 5 as a picture</a>.</p></noscript>
+<script src="story.js" defer></script>
+```
+
+::: {.rest}
+## What I noticed
+
+Queen is at the top whichever way I count, and Somebody To Love is always a favourite.
+That song gets me.
+
+Some great songs came on without me choosing them, like Sign of the Times (thanks, Project Hail Mary, for bringing that one back).
+Then there are The Winner Takes It All and All Too Well, which I always go looking for.
+
+I love the comebacks the most.
+Until June, I hadn't played Everybody Hurts in seven years, though I've probably sung it at karaoke in between.
+Ah, good to have Avril Lavigne back.
+
+## Try it yourself
+
+You can request your data from Spotify's [account privacy page](https://www.spotify.com/account/privacy/).
+Ask for the extended history, and give it some time to arrive.
+
+If we have a song in common, tell me.
+If it's a karaoke song, even better.
+
+## More from my year
+
+A few more things I was curious about.
+Tap one to play it.
+
+```{=html}
+<div class="more">
+<figure>
+<div class="more-head"><strong>Next.</strong><button type="button" aria-label="Play: Next."><i class="bi bi-play-fill" aria-hidden="true"></i></button></div>
+<div class="more-frame"><video muted playsinline preload="none" poster="story/more/1-skipped.jpg" src="story/more/1-skipped.mp4" aria-label="Bar chart of the songs I skipped most: Nothing's Gonna Stop Us Now and Linger 10 times each, American Pie 9, Piano Man, Iris, Sweet Child O' Mine and What's Up? 8 each."></video></div>
+<figcaption>I pressed next 1,632 times this year, on 930 different songs. Once it was 49 in a row. These are the ones I skipped the most. Sorry, Starship and The Cranberries.</figcaption>
+</figure>
+<figure>
+<div class="more-head"><strong>How do I start?</strong><button type="button" aria-label="Play: How do I start?"><i class="bi bi-play-fill" aria-hidden="true"></i></button></div>
+<div class="more-frame"><video muted playsinline preload="none" poster="story/more/2-openers.jpg" src="story/more/2-openers.mp4" aria-label="Bar chart of the songs that opened my listening sessions, and how many of those times I put them on: Under Pressure 15 (10), Somebody To Love 13 (10), I Want To Break Free 11 (7), Manchild 9 (8), All Too Well 9 (7), The Winner Takes It All 9 (5)."></video></div>
+<figcaption>The first song when I come back after half an hour or more. Queen opened 49 of my 515 listening sessions. Under Pressure is a good way to start, apparently.</figcaption>
+</figure>
+<figure>
+<div class="more-head"><strong>Songs that find me</strong><button type="button" aria-label="Play: Songs that find me"><i class="bi bi-play-fill" aria-hidden="true"></i></button></div>
+<div class="more-frame"><video muted playsinline preload="none" poster="story/more/3-find-me.jpg" src="story/more/3-find-me.mp4" aria-label="Bar chart of songs that came on by themselves, and times I put them on: The Winner Takes It All 47 and 16, Take on Me 36 and 3, Sign of the Times 34 and 1, The One That Got Away 32 and 2, I Want To Break Free 32 and 11."></video></div>
+<figcaption>The songs that came on by themselves the most. The Winner Takes It All found me 47 times, and I still went looking for it another 16.</figcaption>
+</figure>
+<figure>
+<div class="more-head"><strong>New songs I kept</strong><button type="button" aria-label="Play: New songs I kept"><i class="bi bi-play-fill" aria-hidden="true"></i></button></div>
+<div class="more-frame"><video muted playsinline preload="none" poster="story/more/4-kept.jpg" src="story/more/4-kept.mp4" aria-label="Timeline of days between a new song coming on and me putting it on: Manchild 38, Haru Haru 15, ONLY 1, What It Sounds Like 59, Breaking Free 1."></video></div>
+<figcaption>473 new songs came on by themselves this year, and 14 became songs I put on myself. Here are the five I put on the most. Manchild took 38 days to win me over.</figcaption>
+</figure>
+<figure>
+<div class="more-head"><strong>Do I let it play?</strong><button type="button" aria-label="Play: Do I let it play?"><i class="bi bi-play-fill" aria-hidden="true"></i></button></div>
+<div class="more-frame"><video muted playsinline preload="none" poster="story/more/5-let-play.jpg" src="story/more/5-let-play.mp4" aria-label="Line chart by quarter since 2022 of how often I let a song play when it came on by itself: highest at 90% in late 2023, lowest at 53% in mid 2025, 63% in late 2026."></video></div>
+<figcaption>When a song comes on by itself, how often do I let it play? It was 90% at the end of 2023, 53% in the middle of 2025, and it's 63% now. Maybe I got pickier?</figcaption>
+</figure>
+</div>
+<script src="more.js" defer></script>
+```
+
+```{=html}
+<details class="counted">
+<summary>Technical notes</summary>
+```
+
+- The data is my Extended Streaming History, from January 1 to November 15, 2026.
+- A play is anything over 30 seconds, and Spotify Wrapped counts them all.
+  "The ones I put on" are the plays where I tapped the song, pressed play or went back to it.
+  The rest came on by themselves, from autoplay, shuffle or a playlist.
+  They're the grey part of the Somebody To Love chart.
+- My top songs combine different versions and some covers, which is how Meryl Streep and ABBA ended up sharing a spot.
+  "More from my year" combines them too, so a song can have more plays there than on Spotify Wrapped.
+- In "Next.", a skip is any time I pressed next, however long the song had played.
+  In "Skip. Play. Repeat.", it's pressing next within the first 30 seconds, so nothing counts as both a skip and a play.
+  "New" means it had never been played on my Spotify before.
+  "Do I let it play?" goes by quarter, starting in 2022.
+- Ocean and sleep sounds count towards the minutes and plays, but not the artists.
+- My history has no plays from 2021, so "Welcome back" may be missing some.
+- I did the counting in R and made the videos with [Remotion](https://www.remotion.dev/).
+  AI helped me write the code, which made this much faster.
+  I decided what to count, what to compare and what to show, and it all runs from scripts, so I can do it again next year.
+  If you want to make your own, [the code is on GitHub](https://github.com/zkleong/my-own-wrapped).
+
+```{=html}
+</details>
+```
+:::

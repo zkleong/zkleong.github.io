@@ -1,0 +1,57 @@
+#title-block-header .description { display: none; } /* kept for the blog list; the intro says it here */
+.intro, .rest > section > p { font-size: 1.1rem; }
+.rest h2 { font-size: 1.6rem; font-weight: 400; margin-top: 2.5rem; padding: 0; border: 0; }
+.counted { margin-top: 2.5rem; font-size: .9rem; color: #5F6366; }
+.counted summary { cursor: pointer; padding: .5rem 0; }
+.counted ul { padding-left: 1.2rem; margin-top: .5rem; }
+body.quarto-dark .counted { color: #9AA4AC; }
+
+/* Story player: one video at a time, tall on phones, wide from 768px (story.js picks the videos) */
+.story { --teal: #0F766E; --muted: #5F6366; --line: #DEE2E6; margin: 1.75rem 0 1rem; outline: 0; }
+body.quarto-dark .story { --teal: #2FB8AA; --muted: #9AA4AC; --line: #2B353C; }
+.story:focus-visible .story-frame { outline: 3px solid var(--teal); outline-offset: 3px; }
+.story-frame { position: relative; aspect-ratio: 9 / 16; width: min(100%, 66vh); margin: 0 auto; background: #fff; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; cursor: pointer; }
+.story-frame video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.story-frame video[hidden] { display: none; }
+.story-bars { position: absolute; top: .7rem; left: .7rem; right: .7rem; display: flex; gap: 4px; }
+.story-bars span { flex: 1; height: 3px; background: #CED4D8; }
+.story-bars i { display: block; height: 100%; width: 0; background: #0F766E; }
+.story button { font: inherit; border: 0; cursor: pointer; }
+.story-play { position: absolute; left: 50%; bottom: 1.5%; transform: translateX(-50%); padding: .4rem 1.3rem .4rem 1rem; background: #0F766E; color: #fff; border-radius: 4px; white-space: nowrap; }
+.story-play[hidden] { display: none; }
+.story-arrow { display: none; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: none; color: var(--teal); font-size: 1.4rem !important; line-height: 1; }
+.story-arrow:hover { background: var(--teal); color: #fff; }
+.story-arrow:disabled { opacity: .35; pointer-events: none; }
+.story button:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.story-foot { display: flex; align-items: center; gap: .25rem; margin-top: .4rem; }
+.story-toggle { width: 2.75rem; height: 2.75rem; margin-left: -.6rem; background: none; color: var(--teal); font-size: 1.5rem !important; line-height: 1; }
+.story-hint { margin: 0; font-size: .85rem; color: var(--muted); }
+.story:not(.ready) .story-arrow, .story:not(.ready) .story-foot, .story:not(.ready) .story-play, .story:not(.ready) .story-hint { display: none; }
+@media (min-width: 768px) {
+  .story { position: relative; }
+  .story-frame { aspect-ratio: 16 / 9; width: min(100%, 124vh); } /* at most 70% of the screen height */
+  .story-play { bottom: 6%; }
+  .story-arrow { display: block; position: absolute; right: 0; bottom: .75rem; }
+  .story-arrow.prev { right: 3rem; }
+}
+/* room beside the column: arrows move to the edges of the player */
+@media (min-width: 1200px) {
+  .story-arrow { right: -3.75rem; bottom: auto; top: calc(50% - 3.4rem); }
+  .story-arrow.prev { right: auto; left: -3.75rem; }
+}
+
+/* "More from my year": small charts that play when tapped (more.js) */
+.more { display: grid; gap: 2.25rem 2rem; margin-top: 1.25rem; --teal: #0F766E; }
+body.quarto-dark .more { --teal: #2FB8AA; }
+.more figure { margin: 0; }
+.more-head { display: flex; align-items: center; justify-content: space-between; min-height: 2.75rem; font-size: 1.1rem; }
+.more-head button { display: none; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--teal); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+.more figure.ready button { display: block; }
+.more-head button:hover { background: var(--teal); color: #fff; }
+.more-head button:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.more-frame { aspect-ratio: 1; background: #fff; border: 1px solid #DEE2E6; border-radius: 4px; overflow: hidden; }
+body.quarto-dark .more-frame { border-color: #2B353C; }
+.more figure.ready .more-frame { cursor: pointer; }
+.more-frame video { display: block; width: 100%; height: 100%; }
+.more figcaption { margin-top: .6rem; font-size: 1rem; line-height: 1.5; color: inherit; text-align: left; }
+@media (min-width: 640px) { .more { grid-template-columns: 1fr 1fr; } }
